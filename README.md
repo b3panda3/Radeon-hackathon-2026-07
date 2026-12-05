@@ -85,6 +85,6 @@ What you'll learn:
    - The video should demonstrate the complete workflow of the project, including command-line and/or GUI operations, execution procedures, and results
 5. **Supplementary materials** in other formats may be submitted to demonstrate the value of the proposed technical solution.
 
-6. ## Individual Contributor/s
+## Individual Contributor/s
 
 - [@qudrat1258](https://github.com/qudrat1258) – Contributed to the development of this project.
